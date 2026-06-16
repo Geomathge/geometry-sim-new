@@ -1,0 +1,6 @@
+{
+  "name": "Geometry",
+  "description": "An interactive math learning applet for segments, rays, angles, lines, 2D shapes, and 3D shapes in Georgian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
